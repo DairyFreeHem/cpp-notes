@@ -5,7 +5,7 @@
 		"type": "shell",
 		"command": "/usr/bin/g++",
 		"problemMatcher": [],
-		"args": ["${file}", "-g", "-o", "${fileDirname}/${fileBasenameNoExtension}.out"]
+		"args": ["${file}", "-g", "-o","-Wall", "${fileDirname}/${fileBasenameNoExtension}.out"]
 	}
 	]
 }
